@@ -237,34 +237,33 @@ def main():
     print("Enter ESC at any prompt to exit.")
 
     while True:
+        print("\n" + "=" * 50)
         print(
-            "\n1. Add a student"
+            "1. Add a student"
             "\n2. Display all students"
-            "\n3. Display class statistics"
-            "\n4. Search for a student"
-            "\n5. Save records"
-            "\n6. Exit"
+            "\n3. Search for a student"
+            "\n4. Display class statistics"
+            "\n5. Save and exit"
         )
+        print("=" * 50)
 
         try:
-            choice = read_input("Choose an option (1-6 or ESC): ")
+            choice = read_input("Choose an option (1-5 or ESC): ")
 
             if choice == "1":
                 add_student(students)
             elif choice == "2":
                 display_students(students)
             elif choice == "3":
-                display_statistics(students)
-            elif choice == "4":
                 search_student(students)
+            elif choice == "4":
+                display_statistics(students)
             elif choice == "5":
-                save_students(students)
-            elif choice == "6":
                 save_students(students)
                 print("Goodbye!")
                 break
             else:
-                print("Invalid choice. Please select 1-6.")
+                print("Invalid choice. Please select 1-5.")
         except EscapeRequested:
             save_students(students)
             print("Goodbye!")
