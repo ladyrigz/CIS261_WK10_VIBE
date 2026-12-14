@@ -1,3 +1,7 @@
+#Zoe Fullerton
+#CIS261
+#WK10 VIBE Coding - Student Grade Calculator
+
 """Student Grade Calculator.
 
 Records are kept as dictionaries and persisted in pipe-delimited text format.
@@ -233,8 +237,10 @@ def main():
     """Run the Student Grade Calculator menu."""
     students = load_students()
 
-    print("\nStudent Grade Calculator")
-    print("Enter ESC at any prompt to exit.")
+    print("=" * 50)
+    print("WELCOME TO STUDENT GRADE CALCULATOR")
+    print("Enter ESC at any prompt, or choose option 5, to save and exit.")
+    print("=" * 50)
 
     while True:
         print("\n" + "=" * 50)
@@ -243,12 +249,12 @@ def main():
             "\n2. Display all students"
             "\n3. Search for a student"
             "\n4. Display class statistics"
-            "\n5. Save and exit"
+            "\n5. Save and exit (or enter ESC)"
         )
         print("=" * 50)
 
         try:
-            choice = read_input("Choose an option (1-5 or ESC): ")
+            choice = read_input("Choose an option (1-5, or ESC to save and exit): ")
 
             if choice == "1":
                 add_student(students)
